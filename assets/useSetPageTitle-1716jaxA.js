@@ -1,0 +1,1 @@
+import{u as c,r as s,s as a}from"./index-B5FK6U9X.js";const o="Francis Lamayo | Fullstack Developer",u=t=>{const e=c();s.useEffect(()=>(e(a({title:t})),()=>{e(a({title:""}))}),[e,t]),s.useEffect(()=>(document.title=t?`${t} | Francis Lamayo`:o,()=>{document.title=o}),[t])};export{u};
