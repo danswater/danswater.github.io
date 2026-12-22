@@ -1,0 +1,1 @@
+import{u as c,r as a,b as s}from"./index--Y0myEtw.js";const o="Francis Lamayo | Fullstack Developer",u=t=>{const e=c();a.useEffect(()=>(e(s({title:t})),()=>{e(s({title:""}))}),[e,t]),a.useEffect(()=>(document.title=t?`${t} | Francis Lamayo`:o,()=>{document.title=o}),[t])};export{u};
