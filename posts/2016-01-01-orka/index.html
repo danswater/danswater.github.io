@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="shortcut icon" href="/assets/favicon-eh-VLwQM.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="theme-color" content="#2c3e50" />
+  <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+  <link rel="manifest" href="/manifest.json" />
+
+  <script>
+    // Apply the theme before first paint. Keep in sync with src/utils/theme.ts.
+    (function () {
+      var theme = 'light';
+      try {
+        var stored = window.localStorage.getItem('theme');
+        if (stored === 'light' || stored === 'dark') {
+          theme = stored;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        try {
+          if (window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'dark';
+        } catch (e2) {}
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.style.colorScheme = theme;
+    })();
+  </script>
+
+  <title>Orka | Francis Lamayo</title>
+  <meta name="description" content="Time Management and Billing Web Application using AngularJS Framework." />
+  <link rel="canonical" href="https://danswater.github.io/posts/2016-01-01-orka" />
+  <meta property="og:site_name" content="Francis Lamayo" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Orka | Francis Lamayo" />
+  <meta property="og:description" content="Time Management and Billing Web Application using AngularJS Framework." />
+  <meta property="og:url" content="https://danswater.github.io/posts/2016-01-01-orka" />
+  <meta property="og:image" content="https://danswater.github.io/images/tritontek930.webp" />
+  <meta property="article:published_time" content="2016-01-01" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@flamayo" />
+  <meta name="twitter:title" content="Orka | Francis Lamayo" />
+  <meta name="twitter:description" content="Time Management and Billing Web Application using AngularJS Framework." />
+  <meta name="twitter:image" content="https://danswater.github.io/images/tritontek930.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Francis Lamayo | Posts" href="/rss.xml" />
+  <script>
+    (function() {
+      var p = window.location.search.match(/[?&]p=([^&]+)/);
+      if (p) {
+        window.history.replaceState(null, '', decodeURIComponent(p[1]));
+      }
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-51pe3vM2.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BLQPZTlq.css">
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
