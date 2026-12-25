@@ -35,7 +35,7 @@
       <link>https://danswater.github.io/posts/2026-04-25-all-about-pickleball</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-25-all-about-pickleball</guid>
       <pubDate>Sat, 25 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A professional, balanced introduction to pickleball, including what it is, how it is played, why it has grown so quickly, and what new players should know before getting started.</description>
+      <description>What pickleball is, the basic rules, why it grew so fast, and how to get started as a beginner.</description>
       <category>pickleball</category>
       <category>sports</category>
       <category>recreation</category>
@@ -47,7 +47,7 @@
       <link>https://danswater.github.io/posts/2026-04-17-is-this-the-beginning-of-the-decline-of-internal-combustion-engine-in-car-industry</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-17-is-this-the-beginning-of-the-decline-of-internal-combustion-engine-in-car-industry</guid>
       <pubDate>Fri, 17 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A professional, neutral look at whether tightening emissions rules, EV growth, and changing consumer demand signal the early decline of the internal combustion engine in the modern car industry.</description>
+      <description>Emissions rules and electric cars are pushing the combustion engine out of its central role. Why its decline is likely to be long and uneven.</description>
       <category>automotive</category>
       <category>internal-combustion-engine</category>
       <category>electric-vehicles</category>
@@ -59,7 +59,7 @@
       <link>https://danswater.github.io/posts/2026-04-16-basic-math-multiplication</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-16-basic-math-multiplication</guid>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A reflective but strongly opinionated post about why multiplication is one of the most important ideas in basic math, and why teaching it as memorization alone misses the point.</description>
+      <description>Multiplication is one of the first big ideas in math. Teaching it only as a table to memorize leaves out the patterns that make later math easier.</description>
       <category>math</category>
       <category>multiplication</category>
       <category>education</category>
@@ -71,7 +71,7 @@
       <link>https://danswater.github.io/posts/2026-04-16-differences-between-css-flex-and-grid</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-16-differences-between-css-flex-and-grid</guid>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A reflective but strongly opinionated take on why Flexbox and Grid are not interchangeable, and why using the wrong one often reveals confusion about layout itself.</description>
+      <description>Flexbox lines items up in one direction, while Grid places them in rows and columns. How to tell which one your layout needs.</description>
       <category>css</category>
       <category>flexbox</category>
       <category>grid</category>
@@ -83,7 +83,7 @@
       <link>https://danswater.github.io/posts/2026-04-16-how-ai-is-changing-the-tech-industry</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-16-how-ai-is-changing-the-tech-industry</guid>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A reflective but strongly opinionated look at why AI is not just another trend, but the force reshaping how software is built, teams are run, and value is created in tech.</description>
+      <description>AI is changing how software gets built, what users expect from products, and why good judgment now matters more than routine work.</description>
       <category>ai</category>
       <category>tech</category>
       <category>software</category>
@@ -95,7 +95,7 @@
       <link>https://danswater.github.io/posts/2026-04-16-how-backbone-js-shaped-modern-frontend-development</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-16-how-backbone-js-shaped-modern-frontend-development</guid>
       <pubDate>Thu, 16 Apr 2026 00:00:00 GMT</pubDate>
-      <description>A reflective but strongly opinionated look at why Backbone.js mattered far more than its current relevance suggests, and how it quietly shaped the structure of modern frontend engineering.</description>
+      <description>Backbone.js gave messy jQuery code models, views and routers. Few teams choose it today, but modern frontend work still builds on its ideas.</description>
       <category>backbonejs</category>
       <category>javascript</category>
       <category>frontend</category>
