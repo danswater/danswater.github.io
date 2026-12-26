@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <link rel="shortcut icon" href="/assets/favicon-eh-VLwQM.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="theme-color" content="#2c3e50" />
+  <meta name="theme-color" content="#FFFFFF" />
   <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
@@ -13,7 +13,7 @@
   <link rel="manifest" href="/manifest.json" />
 
   <script>
-    // Apply the theme before first paint. Keep in sync with src/utils/theme.ts.
+    // Apply the theme before first paint. Keep in sync with src/utils/theme.ts and colours.ts.
     (function () {
       var theme = 'light';
       try {
@@ -30,14 +30,15 @@
       }
       document.documentElement.setAttribute('data-theme', theme);
       document.documentElement.style.colorScheme = theme;
+      document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#17171A' : '#FFFFFF');
     })();
   </script>
 
   <title>Page not found | Francis Lamayo</title>
   <meta name="robots" content="noindex" />
   <link rel="alternate" type="application/rss+xml" title="Francis Lamayo | Posts" href="/rss.xml" />
-  <script type="module" crossorigin src="/assets/index-7cma1Gmb.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-txHrtEUS.css">
+  <script type="module" crossorigin src="/assets/index-C_uBf73R.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BFihwoT2.css">
 </head>
   <body>
     <div id="root"></div>
