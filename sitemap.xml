@@ -24,6 +24,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://danswater.github.io/posts/2026-12-26-prerendering-a-react-app-for-github-pages</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://danswater.github.io/posts/2026-04-27-how-ai-integrates-with-your-day-to-day-tasks</loc>
     <lastmod>2026-04-27</lastmod>
     <priority>0.7</priority>

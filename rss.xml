@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://danswater.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Prerendering a React App for GitHub Pages</title>
+      <link>https://danswater.github.io/posts/2026-12-26-prerendering-a-react-app-for-github-pages</link>
+      <guid isPermaLink="true">https://danswater.github.io/posts/2026-12-26-prerendering-a-react-app-for-github-pages</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description>How a short build script gives a Vite and TanStack Router site full HTML pages on GitHub Pages, with the code and five problems to watch for.</description>
+      <category>react</category>
+      <category>vite</category>
+      <category>tanstack-router</category>
+      <category>prerendering</category>
+      <category>github-pages</category>
+    </item>
+    <item>
       <title>How AI Integrates With Your Day-to-Day Tasks</title>
       <link>https://danswater.github.io/posts/2026-04-27-how-ai-integrates-with-your-day-to-day-tasks</link>
       <guid isPermaLink="true">https://danswater.github.io/posts/2026-04-27-how-ai-integrates-with-your-day-to-day-tasks</guid>
